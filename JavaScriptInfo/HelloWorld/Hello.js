@@ -1,0 +1,1 @@
+alert("I'm still JavaScript! (But in a different file)");
